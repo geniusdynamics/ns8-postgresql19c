@@ -20,9 +20,9 @@ reponame="postgresql19c"
 corepack_version=0.36.0
 # Client endpoint (HAProxy LTS) and optional pgAdmin, pulled at install
 # renovate: datasource=docker depName=docker.io/library/haproxy
-haproxy_image="docker.io/library/haproxy:3.2.27-alpine"
+haproxy_image="docker.io/library/haproxy:3.2.28-alpine"
 # renovate: datasource=docker depName=docker.io/dpage/pgadmin4
-pgadmin_image="docker.io/dpage/pgadmin4:9.19.0"
+pgadmin_image="docker.io/dpage/pgadmin4:9.20.0"
 
 # Runtime image: PostgreSQL 19 + Patroni + etcd (server/Containerfile pins
 # every version). Published next to the module image with the same tag.
